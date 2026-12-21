@@ -1,0 +1,41 @@
+
+# Documentation
+docs/
+
+# IDE settings
+.vscode/
+
+# Python virtual environments
+.venv/
+.venv-run/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+
+# Backend
+backend/.venv/
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/*.db
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/build/
+frontend/dist/
+
+# Ignore node_modules anywhere in the project
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

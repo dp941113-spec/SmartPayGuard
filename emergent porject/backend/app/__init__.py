@@ -1,0 +1,1 @@
+"""SmartPayGuard backend application package."""
